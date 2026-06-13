@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2 id="sidebarStudent">Student</h2>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+<a href="courses.html">📚 Courses</a>
+<a href="notes.html">📄 Notes</a>
+<a href="videos.html">🎥 Videos</a>
+<a href="assignments.html">📝 Assignments</a>
+<a href="attendance.html">📊 Attendance</a>
+<a href="marks.html">📈 Marks</a>
+<a href="quiz.html">❓ Quiz</a>
+<a href="profile.html">👤 Profile</a>
+<a href="notifications.html">🔔 Notifications</a>
+<a href="timetable.html">📅 Timetable</a>
+<a href="hallticket.html">🎫 Hall Ticket</a>
+<a href="cgpa.html">🎓 CGPA Calculator</a>
+<a href="faculty.html">👨‍🏫 Faculty Panel</a>
+<a href="admin.html">⚙️ Admin Panel</a>
+
+<a href="#" onclick="logout()">
+🚪 Logout
+</a>
+
+</div>
+
+<div class="content">
+
+<h1 id="welcomeText"></h1>
+
+<br>
+
+<div class="cards">
+
+<div class="card">
+<h3>Attendance</h3>
+<h1 id="attendanceValue"></h1>
+</div>
+
+<div class="card">
+<h3>CGPA</h3>
+<h1 id="cgpaValue"></h1>
+</div>
+
+<div class="card">
+<h3>Assignments</h3>
+<h1 id="assignmentValue"></h1>
+</div>
+
+<div class="card">
+<h3>Roll No</h3>
+<h1 id="studentRoll"></h1>
+</div>
+
+</div>
+
+<br>
+
+<div class="card">
+
+<h2>Student Information</h2>
+
+<p><b>Name:</b> <span id="studentNameDisplay"></span></p>
+
+<p><b>Email:</b> <span id="studentEmailDisplay"></span></p>
+
+<p><b>Branch:</b> <span id="studentBranchDisplay"></span></p>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

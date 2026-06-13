@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Video Lectures</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+    <h2>College LMS</h2>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+
+    <a href="courses.html">📚 Courses</a>
+
+    <a href="notes.html">📄 Notes</a>
+
+    <a href="videos.html">🎥 Videos</a>
+
+    <a href="assignments.html">📝 Assignments</a>
+
+    <a href="attendance.html">📊 Attendance</a>
+
+    <a href="marks.html">📈 Marks</a>
+
+    <a href="quiz.html">❓ Quiz</a>
+
+    <a href="profile.html">👤 Profile</a>
+
+    <a href="notifications.html">🔔 Notifications</a>
+
+    <a href="admin.html">⚙ Admin</a>
+
+</div>
+
+<!-- Main Content -->
+
+<div class="content">
+
+    <h1>Video Lectures</h1>
+
+    <br>
+
+    <button class="btn" onclick="darkMode()">
+        Dark Mode
+    </button>
+
+    <br><br>
+
+    <input
+    type="text"
+    id="videoSearch"
+    placeholder="Search Videos..."
+    onkeyup="searchVideos()">
+
+    <br><br>
+
+    <div class="cards">
+
+        <!-- Java -->
+
+        <div class="card video-card">
+
+            <h3>Java Programming</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/eIrMbAQSU34"
+            allowfullscreen>
+            </iframe>
+
+            <p>Java Basics for Beginners</p>
+
+        </div>
+
+        <!-- DBMS -->
+
+        <div class="card video-card">
+
+            <h3>Database Management System</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/HXV3zeQKqGY"
+            allowfullscreen>
+            </iframe>
+
+            <p>DBMS Complete Introduction</p>
+
+        </div>
+
+        <!-- HTML -->
+
+        <div class="card video-card">
+
+            <h3>HTML & CSS</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/qz0aGYrrlhU"
+            allowfullscreen>
+            </iframe>
+
+            <p>HTML Crash Course</p>
+
+        </div>
+
+        <!-- JavaScript -->
+
+        <div class="card video-card">
+
+            <h3>JavaScript</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/W6NZfCO5SIk"
+            allowfullscreen>
+            </iframe>
+
+            <p>JavaScript for Beginners</p>
+
+        </div>
+
+        <!-- Machine Learning -->
+
+        <div class="card video-card">
+
+            <h3>Machine Learning</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/GwIo3gDZCVQ"
+            allowfullscreen>
+            </iframe>
+
+            <p>Introduction to Machine Learning</p>
+
+        </div>
+
+        <!-- Operating Systems -->
+
+        <div class="card video-card">
+
+            <h3>Operating Systems</h3>
+
+            <iframe
+            width="100%"
+            height="220"
+            src="https://www.youtube.com/embed/vBURTt97EkA"
+            allowfullscreen>
+            </iframe>
+
+            <p>Operating System Concepts</p>
+
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <!-- Recently Added -->
+
+    <div class="card">
+
+        <h2>Recently Added Videos</h2>
+
+        <br>
+
+        <ul>
+
+            <li>Java Collections Framework</li>
+
+            <li>Advanced SQL Queries</li>
+
+            <li>CSS Flexbox Tutorial</li>
+
+            <li>Machine Learning Algorithms</li>
+
+            <li>Operating System Scheduling</li>
+
+        </ul>
+
+    </div>
+
+    <br>
+
+    <!-- Recommended -->
+
+    <div class="card">
+
+        <h2>Recommended Learning Path</h2>
+
+        <br>
+
+        <ol>
+
+            <li>HTML & CSS</li>
+
+            <li>JavaScript</li>
+
+            <li>Java Programming</li>
+
+            <li>DBMS</li>
+
+            <li>Operating Systems</li>
+
+            <li>Machine Learning</li>
+
+        </ol>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

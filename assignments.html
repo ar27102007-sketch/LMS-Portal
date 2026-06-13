@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Assignments</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>College LMS</h2>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+<a href="courses.html">📚 Courses</a>
+<a href="notes.html">📄 Notes</a>
+<a href="videos.html">🎥 Videos</a>
+<a href="assignments.html">📝 Assignments</a>
+
+</div>
+
+<div class="content">
+
+<h1>Assignment Management</h1>
+
+<table>
+
+<tr>
+<th>Subject</th>
+<th>Assignment</th>
+<th>Due Date</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Java</td>
+<td>OOP Concepts</td>
+<td>20-Jun-2026</td>
+<td style="color:red;">Pending</td>
+</tr>
+
+<tr>
+<td>DBMS</td>
+<td>SQL Queries</td>
+<td>25-Jun-2026</td>
+<td style="color:green;">Submitted</td>
+</tr>
+
+<tr>
+<td>Web Development</td>
+<td>College Website</td>
+<td>30-Jun-2026</td>
+<td style="color:red;">Pending</td>
+</tr>
+
+</table>
+
+<br>
+
+<div class="card">
+
+<h2>Submit Assignment</h2>
+
+<input type="file" id="assignmentFile">
+
+<button class="btn"
+onclick="submitAssignment()">
+Submit
+</button>
+
+<p id="submitMsg"></p>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
